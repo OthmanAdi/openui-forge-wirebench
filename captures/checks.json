@@ -1,0 +1,17 @@
+{
+  "request": {
+    "model": "qwen2.5:3b",
+    "system": "Output exactly one line of OpenUI Lang. Start with root = . Only emit the requested call. All arguments must be JSON strings with double quotes. No other text. Available components: Checklist(title, first, second, third) with three practical checks; Comparison(title, firstName, firstDetail, secondName, secondDetail) showing two alternatives. Example: root = Checklist(\"Release review\", \"Run tests\", \"Inspect logs\", \"Tag release\").",
+    "prompt": "Use Checklist to answer: What three things should I check before shipping a streaming interface? Include the HTTP content type, the stream adapter and the rendered screen. Return only the one OpenUI Lang statement.",
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 200
+    },
+    "keep_alive": 0
+  },
+  "model": "qwen2.5:3b",
+  "generatedAt": "2026-12-10T15:43:57.4347454Z",
+  "response": "root = Checklist(\"Prepare for streaming interface\", \"Check HTTP content type\", \"Verify stream adapter configuration\", \"Inspect rendered screen\")"
+}

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.herenow/
+test-results/
+playwright-report/
+*.local
+.env*

@@ -1,0 +1,17 @@
+{
+  "request": {
+    "model": "qwen2.5:3b",
+    "system": "Output exactly one line of OpenUI Lang. Start with root = . Only emit the requested call. All arguments must be JSON strings with double quotes. No other text. Available components: Checklist(title, first, second, third) with three practical checks; Comparison(title, firstName, firstDetail, secondName, secondDetail) showing two alternatives. Example: root = Checklist(\"Release review\", \"Run tests\", \"Inspect logs\", \"Tag release\").",
+    "prompt": "Compare how to recognize SSE and NDJSON on the wire. Output exactly five quoted strings in a Comparison call. Arg 1 is the short heading. Arg 2 is the name SSE. Arg 3 explains its data: prefix. Arg 4 is the name NDJSON. Arg 5 explains one JSON object per line. Return only the single OpenUI Lang statement.",
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 200
+    },
+    "keep_alive": 0
+  },
+  "model": "qwen2.5:3b",
+  "generatedAt": "2026-12-10T15:45:26.6627025Z",
+  "response": "root = Comparison(\"Wire protocols\", \"SSE\", \"Prefix delineation of JSON objects\", \"NDJSON\", \"JSON object per line\")"
+}
