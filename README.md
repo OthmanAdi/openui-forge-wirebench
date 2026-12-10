@@ -2,7 +2,7 @@
 
 Wirebench helps developers diagnose a streaming API that returns HTTP 200 while an OpenUI screen stays blank. Replay a local model’s answer through two different backend formats, inspect the bytes, and try the same readers against your own response body.
 
-**[Open the live Wirebench](https://bold-reef-8b7y.here.now/) · [Reproduce a run](QUICKSTART.md) · [OpenUI Forge](https://github.com/OthmanAdi/openui-forge)**
+**[Open the live Wirebench](https://bold-reef-8b7y.here.now/) · [Watch the demo](https://youtu.be/yS5j5vOO9kY) · [Reproduce a run](QUICKSTART.md) · [OpenUI Forge](https://github.com/OthmanAdi/openui-forge)**
 
 ## Try the failure and repair
 
